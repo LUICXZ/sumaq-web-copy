@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import "./globals.css";
-// Si te sale error en estas lineas rojas, cambialo por: import Navbar from "../components/Navbar";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+// Usamos rutas relativas (../) para evitar problemas con alias
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
   title: "Sumaq Projects",
-  description: "Inmobiliaria y Venta de Lotes",
+  description: "Venta de lotes e inmuebles",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="es">
-      <body className="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
+      <body className="flex flex-col min-h-screen">
         <Navbar />
-        <main className="flex-grow container mx-auto px-4 py-6">
+        <main className="flex-grow container mx-auto p-4">
           {children}
         </main>
         <Footer />
