@@ -1,95 +1,92 @@
 import Link from 'next/link';
-import { FaFacebookF, FaInstagram, FaTiktok, FaYoutube, FaWhatsapp } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaTiktok, FaYoutube, FaWhatsapp, FaMapMarkerAlt, FaEnvelope, FaPhoneAlt } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-slate-950 text-gray-300 py-12 mt-10 border-t border-slate-800">
+    <footer className="bg-sumaq-dark text-gray-300 pt-16 pb-8 border-t border-gray-800 font-light">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           
-          {/* COLUMNA 1: IDENTIDAD */}
-          <div>
-            <h2 className="text-2xl font-bold text-yellow-500 mb-4">SUMAQ PROJECTS</h2>
-            <p className="text-sm text-gray-400 leading-relaxed">
+          {/* 1. IDENTIDAD DE MARCA */}
+          <div className="space-y-4">
+            <div className="flex flex-col leading-none mb-4">
+                <span className="text-2xl font-extrabold text-white tracking-wide">SUMAQ</span>
+                <span className="text-xs font-light tracking-[0.3em] text-sumaq-red">projects</span>
+            </div>
+            <p className="text-sm leading-relaxed text-gray-400">
               Expertos en desarrollo inmobiliario y venta de lotes. 
-              Construimos el futuro que tu familia merece con seguridad y confianza.
+              Construimos el futuro que tu familia merece con seguridad legal y la mejor infraestructura.
             </p>
           </div>
 
-          {/* COLUMNA 2: ENLACES RÁPIDOS */}
-          <div className="flex flex-col gap-2">
-            <h3 className="text-lg font-bold text-white mb-4">Navegación</h3>
-            <Link href="/" className="hover:text-yellow-400 transition w-fit">Inicio</Link>
-            <Link href="/nosotros" className="hover:text-yellow-400 transition w-fit">Nosotros</Link>
-            <Link href="/proyectos" className="hover:text-yellow-400 transition w-fit">Proyectos</Link>
-            <Link href="/contacto" className="hover:text-yellow-400 transition w-fit">Contacto</Link>
+          {/* 2. ENLACES RÁPIDOS */}
+          <div>
+            <h3 className="text-white font-bold mb-6 border-l-4 border-sumaq-red pl-3 uppercase text-sm tracking-wider">
+              Navegación
+            </h3>
+            <ul className="space-y-3 text-sm">
+              <li><Link href="/" className="hover:text-sumaq-red hover:pl-2 transition-all">Inicio</Link></li>
+              <li><Link href="/nosotros" className="hover:text-sumaq-red hover:pl-2 transition-all">Nosotros</Link></li>
+              <li><Link href="/proyectos" className="hover:text-sumaq-red hover:pl-2 transition-all">Proyectos Disponibles</Link></li>
+              <li><Link href="/contacto" className="hover:text-sumaq-red hover:pl-2 transition-all">Agendar Visita</Link></li>
+            </ul>
           </div>
 
-          {/* COLUMNA 3: REDES SOCIALES */}
+          {/* 3. CONTACTO DIRECTO */}
           <div>
-            <h3 className="text-lg font-bold text-white mb-4">Síguenos</h3>
-            <div className="flex gap-4">
+            <h3 className="text-white font-bold mb-6 border-l-4 border-sumaq-red pl-3 uppercase text-sm tracking-wider">
+              Contáctanos
+            </h3>
+            <ul className="space-y-4 text-sm">
+              <li className="flex items-start gap-3">
+                <FaMapMarkerAlt className="text-sumaq-red mt-1 text-lg" />
+                <span>Imperial - Cañete,<br/>Lima, Perú</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <FaPhoneAlt className="text-sumaq-red" />
+                <span>+51 956 771 321</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <FaEnvelope className="text-sumaq-red" />
+                <span>informes@sumaqprojects.com</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* 4. REDES SOCIALES */}
+          <div>
+            <h3 className="text-white font-bold mb-6 border-l-4 border-sumaq-red pl-3 uppercase text-sm tracking-wider">
+              Síguenos
+            </h3>
+            <div className="flex gap-3">
               {/* Facebook */}
-              <a 
-                href="https://facebook.com" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="bg-slate-800 p-3 rounded-full hover:bg-blue-600 hover:text-white transition group"
-                aria-label="Facebook"
-              >
-                <FaFacebookF className="text-xl group-hover:scale-110 transition" />
+              <a href="https://facebook.com" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-[#1877F2] hover:text-white transition-all transform hover:-translate-y-1">
+                <FaFacebookF />
               </a>
-
               {/* Instagram */}
-              <a 
-                href="https://instagram.com" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="bg-slate-800 p-3 rounded-full hover:bg-pink-600 hover:text-white transition group"
-                aria-label="Instagram"
-              >
-                <FaInstagram className="text-xl group-hover:scale-110 transition" />
+              <a href="https://instagram.com" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-gradient-to-br hover:from-purple-500 hover:to-pink-500 hover:text-white transition-all transform hover:-translate-y-1">
+                <FaInstagram />
               </a>
-
               {/* TikTok */}
-              <a 
-                href="https://tiktok.com" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="bg-slate-800 p-3 rounded-full hover:bg-black hover:text-white hover:border hover:border-white transition group"
-                aria-label="TikTok"
-              >
-                <FaTiktok className="text-xl group-hover:scale-110 transition" />
+              <a href="https://tiktok.com" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-black hover:text-white hover:border hover:border-gray-600 transition-all transform hover:-translate-y-1">
+                <FaTiktok />
               </a>
-
-              {/* YouTube */}
-              <a 
-                href="https://youtube.com" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="bg-slate-800 p-3 rounded-full hover:bg-red-600 hover:text-white transition group"
-                aria-label="YouTube"
-              >
-                <FaYoutube className="text-xl group-hover:scale-110 transition" />
-              </a>
-
                {/* WhatsApp */}
-               <a 
-                href="https://wa.me/51918944885?text=Hola,%20estoy%20interesado%20en%20información%20sobre%20los%20lotes." 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="bg-slate-800 p-3 rounded-full hover:bg-green-500 hover:text-white transition group"
-                aria-label="WhatsApp"
-              >
-                <FaWhatsapp className="text-xl group-hover:scale-110 transition" />
+               <a href="https://wa.me/51956771321" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-[#25D366] hover:text-white transition-all transform hover:-translate-y-1">
+                <FaWhatsapp className="text-lg"/>
               </a>
             </div>
           </div>
         </div>
 
-        {/* COPYRIGHT */}
-        <div className="border-t border-slate-800 pt-8 text-center text-sm text-gray-500">
+        {/* BARRA INFERIOR DE COPYRIGHT */}
+        <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
           <p>© {new Date().getFullYear()} SUMAQ PROJECTS E.I.R.L. - Todos los derechos reservados.</p>
+          <div className="flex gap-4 mt-4 md:mt-0">
+            <a href="#" className="hover:text-white transition">Política de Privacidad</a>
+            <a href="#" className="hover:text-white transition">Términos y Condiciones</a>
+          </div>
         </div>
       </div>
     </footer>

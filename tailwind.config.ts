@@ -8,17 +8,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Paleta oficial basada en el logo
-        sumaqRed: {
-          DEFAULT: '#FF2E4D', // Rojo vibrante del logo (aprox)
-          dark: '#D91A36',    // Un poco más oscuro para hover
+        sumaq: {
+          dark: '#0F172A',   // Fondo oscuro footer
+          primary: '#002060', // Azul Corporativo (Gunmetal)
+          red: '#E31C3D',     // Rojo Hexagonal
+          gray: '#94A3B8',    // Gris textos
         },
-        sumaqBlue: {
-          DEFAULT: '#002060', // Azul marino profundo del banner
-          dark: '#001540',    // Azul noche para el footer
-        },
-        background: "var(--background)",
-        foreground: "var(--foreground)",
       },
     },
   },
