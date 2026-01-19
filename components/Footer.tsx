@@ -28,8 +28,8 @@ const Footer = () => {
             <ul className="space-y-3 text-sm">
               <li><Link href="/" className="hover:text-sumaq-red hover:pl-2 transition-all">Inicio</Link></li>
               <li><Link href="/nosotros" className="hover:text-sumaq-red hover:pl-2 transition-all">Nosotros</Link></li>
-              <li><Link href="/proyectos" className="hover:text-sumaq-red hover:pl-2 transition-all">Proyectos Disponibles</Link></li>
-              <li><Link href="/contacto" className="hover:text-sumaq-red hover:pl-2 transition-all">Agendar Visita</Link></li>
+              <li><Link href="/servicios" className="hover:text-sumaq-red hover:pl-2 transition-all">Nuestros Servicios</Link></li>
+              <li><Link href="/contacto" className="hover:text-sumaq-red hover:pl-2 transition-all">Contacto</Link></li>
             </ul>
           </div>
 
@@ -41,11 +41,11 @@ const Footer = () => {
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
                 <FaMapMarkerAlt className="text-sumaq-red mt-1 text-lg" />
-                <span>Imperial - Cañete,<br/>Lima, Perú</span>
+                <span>San Vicente - Cañete,<br/>Lima, Perú</span>
               </li>
               <li className="flex items-center gap-3">
                 <FaPhoneAlt className="text-sumaq-red" />
-                <span>+51 956 771 321</span>
+                <span>+51 956 771 321</span> 
               </li>
               <li className="flex items-center gap-3">
                 <FaEnvelope className="text-sumaq-red" />
@@ -61,16 +61,12 @@ const Footer = () => {
             </h3>
             <div className="flex gap-3">
               {/* Facebook */}
-              <a href="https://facebook.com" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-[#1877F2] hover:text-white transition-all transform hover:-translate-y-1">
+              <a href="https://www.facebook.com/Sumaqprojects.pe" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-[#1877F2] hover:text-white transition-all transform hover:-translate-y-1">
                 <FaFacebookF />
               </a>
               {/* Instagram */}
-              <a href="https://instagram.com" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-gradient-to-br hover:from-purple-500 hover:to-pink-500 hover:text-white transition-all transform hover:-translate-y-1">
+              <a href="https://www.instagram.com/sumaq_projects/" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-gradient-to-br hover:from-purple-500 hover:to-pink-500 hover:text-white transition-all transform hover:-translate-y-1">
                 <FaInstagram />
-              </a>
-              {/* TikTok */}
-              <a href="https://tiktok.com" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-black hover:text-white hover:border hover:border-gray-600 transition-all transform hover:-translate-y-1">
-                <FaTiktok />
               </a>
                {/* WhatsApp */}
                <a href="https://wa.me/51956771321" target="_blank" className="bg-gray-800 p-3 rounded-lg hover:bg-[#25D366] hover:text-white transition-all transform hover:-translate-y-1">
