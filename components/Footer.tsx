@@ -49,7 +49,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <FaEnvelope className="text-sumaq-red" />
-                <span>informes@sumaqprojects.com</span>
+                <span>Sumaqprojectseirl@gmail.com</span>
               </li>
             </ul>
           </div>
