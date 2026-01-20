@@ -25,18 +25,33 @@ export default function ContactoPage() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
 
+    // Creamos el FormData manualmente para asegurar que los campos coinciden
+    const form = new FormData();
+    form.append("Fecha", new Date().toLocaleString());
+    form.append("Nombre", formData.Nombre);
+    form.append("Celular", formData.Celular);
+    form.append("Provincia", formData.Provincia);
+    form.append("Distrito", formData.Distrito);
+    form.append("Servicio", formData.Servicio);
+    form.append("Presupuesto", formData.Presupuesto);
+    form.append("Mensaje", formData.Mensaje);
+
     try {
-      // 1. ENVIAR DATOS A GOOGLE SHEETS (EXCEL)
+      // 1. ENVIAR A GOOGLE SHEETS (MODO NO-CORS)
+      // "no-cors" permite enviar datos sin que el navegador bloquee la solicitud por seguridad
       await fetch(GOOGLE_SCRIPT_URL, {
         method: "POST",
-        body: new FormData(e.target as HTMLFormElement),
+        mode: "no-cors", // <--- ESTA ES LA CLAVE PARA QUE NO FALLE
+        body: form,
       });
 
-      // 2. PREPARAR MENSAJE DE WHATSAPP (Actualizado con Ubicación)
+      // Nota: Con no-cors no podemos saber si se guardó bien, así que asumimos éxito.
+
+      // 2. PREPARAR MENSAJE COMPLETO DE WHATSAPP
       const text = `Hola Sumaq, nuevo contacto desde la web.%0A%0A👤 *Nombre:* ${formData.Nombre}%0A📱 *Celular:* ${formData.Celular}%0A📍 *Ubicación:* ${formData.Distrito}, ${formData.Provincia}%0A%0A🛠 *Interés:* ${formData.Servicio}%0A💰 *Presupuesto:* ${formData.Presupuesto}%0A💬 *Mensaje:* ${formData.Mensaje || "Sin mensaje adicional"}`;
       
       // 3. REDIRIGIR A WHATSAPP
@@ -48,9 +63,8 @@ export default function ContactoPage() {
       });
 
     } catch (error) {
-      console.error("Error al guardar en Excel", error);
-      alert("Te redirigiremos al WhatsApp para finalizar tu consulta.");
-      // Redirección de respaldo
+      console.error("Error crítico", error);
+      alert("Error de conexión. Te redirigimos al WhatsApp.");
       const text = `Hola Sumaq. Mi nombre es *${formData.Nombre}* y estoy interesado en *${formData.Servicio}*.`;
       window.open(`https://wa.me/51956771321?text=${text}`, '_blank');
     } finally {
