@@ -141,9 +141,11 @@ export default function ServiciosPage() {
                     Cotizar servicio
                 </Link>
 
-                {/* BOTÓN 2: Enviar Correo (Abre Outlook/Gmail) */}
+                {/* BOTÓN 2: Enviar Correo (Actualizado) */}
                 <a 
-                    href="mailto:informes@sumaqprojects.com?subject=Consulta%20desde%20Web%20-%20Solicitud%20de%20Cotización"
+                    href="mailto:Sumaqprojectseirl@gmail.com?subject=Consulta%20desde%20Web%20-%20Solicitud%20de%20Cotización"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-sumaq-dark transition flex items-center justify-center gap-2"
                 >
                     <span className="text-xl">✉️</span> Enviar Correo
