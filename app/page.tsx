@@ -29,7 +29,7 @@ export default function ContactoPage() {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     let { name, value } = e.target;
 
-    // --- VALIDACIÓN PARA EL NOMBRE ---
+    //--- VALIDACIÓN PARA EL NOMBRE --
     if (name === "Nombre") {
       const soloLetras = /^[a-zA-Z\u00C0-\u00FF\s]*$/;
       
