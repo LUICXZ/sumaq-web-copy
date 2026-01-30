@@ -7,7 +7,7 @@ export default function Navbar() {
       <div className="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
         
         {/* LOGO + TEXTO */}
-        <Link href="/" className="flex items-center gap-3 group">
+        <Link href="/" className="flex items-center gap-1 group">
             {/* IMAGEN DEL LOGO EN EL NAVBAR */}
             <div className="relative w-12 h-12">
                {/* Asegúrate de que logo-sf.png esté en la carpeta public */}
@@ -21,7 +21,7 @@ export default function Navbar() {
             {/* TEXTO DEL LOGO */}
             <div className="flex flex-col leading-none">
                 <span className="text-3xl font-extrabold tracking-wide text-white">
-                    SUMAQ
+                    UMAQ
                 </span>
                 <span className="text-sm font-light tracking-[0.2em] text-gray-300 text-right -mt-1">
                     projects
